@@ -264,6 +264,7 @@ Pay the lesser of:
 - [IRS Publication 334](https://www.irs.gov/publications/p334) — Tax Guide for Small Businesses.
 - [IRS Publication 587](https://www.irs.gov/publications/p587) — Business Use of Your Home.
 - [IRS Form 1040-ES](https://www.irs.gov/pub/irs-pdf/f1040es.pdf) — Estimated Tax for Individuals.
+- [SmartBizCalc — SE Tax & Freelancer Calculators](https://www.smartbizcalc.com/self-employment-tax-calculator.html) — Free self-employment tax calculator (Schedule SE, 15.3% / 92.35% base, deductible half), quarterly estimated tax estimator, 1099 vs W-2 cost comparison, and 700+ additional US small business finance tools. No sign-up required.
 
 ---
 
