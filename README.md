@@ -268,6 +268,7 @@ Pay the lesser of:
 ---
 
 ## Payroll & Salary Calculators
+- [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 
 ### After-Tax Pay Formula
 
