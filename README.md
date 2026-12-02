@@ -264,8 +264,17 @@ Pay the lesser of:
 - [IRS Publication 334](https://www.irs.gov/publications/p334) — Tax Guide for Small Businesses.
 - [IRS Publication 587](https://www.irs.gov/publications/p587) — Business Use of Your Home.
 - [IRS Form 1040-ES](https://www.irs.gov/pub/irs-pdf/f1040es.pdf) — Estimated Tax for Individuals.
+- [SmartBizCalc — SE Tax & Freelancer Calculators](https://www.smartbizcalc.com/self-employment-tax-calculator.html) — Free self-employment tax calculator (Schedule SE, 15.3% / 92.35% base, deductible half), quarterly estimated tax estimator, 1099 vs W-2 cost comparison, and 700+ additional US small business finance tools. No sign-up required.
 
 ---
+
+
+### Online Calculators for Self-Employed
+
+- [SmartBizCalc Self-Employment Tax Calculator](https://smartbizcalc.com/self-employment-tax-calculator.html) — Compute your SE tax liability (15.3% / 2.9%) and the deductible half, with 2025–2026 SS wage base applied.
+- [SmartBizCalc Quarterly Tax Calculator](https://smartbizcalc.com/quarterly-tax-calculator.html) — Estimate Q1–Q4 estimated tax payments; handles self-employment income, W-2 wages, and safe harbor rules.
+- [SmartBizCalc 1099 vs W-2 Calculator](https://smartbizcalc.com/1099-vs-w2-calculator.html) — Side-by-side net take-home comparison accounting for SE tax, employer FICA, and benefits differential.
+- [SmartBizCalc Payroll Tax Calculator](https://smartbizcalc.com/payroll-tax-calculator.html) — Employer-side payroll tax breakdown (FICA, FUTA, SUTA) for small business owners and their employees.
 
 ## Payroll & Salary Calculators
 
