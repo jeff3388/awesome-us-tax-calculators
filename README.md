@@ -264,6 +264,9 @@ Pay the lesser of:
 - [IRS Publication 334](https://www.irs.gov/publications/p334) — Tax Guide for Small Businesses.
 - [IRS Publication 587](https://www.irs.gov/publications/p587) — Business Use of Your Home.
 - [IRS Form 1040-ES](https://www.irs.gov/pub/irs-pdf/f1040es.pdf) — Estimated Tax for Individuals.
+- [MindPalettes Estimated Tax Calculator 2027](https://mindpalettes.com/tools/estimated-tax-calculator/) — Estimates 2027 quarterly estimated tax payments for self-employed taxpayers, combining self-employment and income tax with due dates and a set-aside percentage.
+- [MindPalettes Self-Employment Tax Calculator 2027](https://mindpalettes.com/tools/self-employment-tax-calculator/) — Calculates 2027 self-employment tax with a Social Security and Medicare breakdown, the deductible half, and an income tax estimate.
+- [MindPalettes 1099 Threshold Checker 2027](https://mindpalettes.com/tools/1099-threshold-checker/) — Checks whether a 2027 payment requires a 1099-NEC, 1099-MISC, or 1099-K, with the applicable thresholds explained.
 
 ---
 
