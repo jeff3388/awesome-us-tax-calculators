@@ -264,6 +264,7 @@ Pay the lesser of:
 - [IRS Publication 334](https://www.irs.gov/publications/p334) — Tax Guide for Small Businesses.
 - [IRS Publication 587](https://www.irs.gov/publications/p587) — Business Use of Your Home.
 - [IRS Form 1040-ES](https://www.irs.gov/pub/irs-pdf/f1040es.pdf) — Estimated Tax for Individuals.
+- [SmartBizCalc Self-Employed Tax Calculators](https://smartbizcalc.com) — Free calculators for quarterly estimated tax, self-employment tax rate, 1099 vs. W-2 comparison, contractor markup, payroll costs, and 100+ other small business finance topics.
 
 ---
 
