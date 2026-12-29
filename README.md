@@ -285,6 +285,10 @@ Biweekly After-Tax = Net Annual / 26
 Hourly Equivalent = Net Annual / (hours/week × 52)
 ```
 
+### Calculators
+
+- [NYC Salary After Tax Calculator](https://nycincomecalculator.com/nyc-salary-after-tax-calculator/) — Free calculator that estimates take-home pay in New York City after federal, New York State and NYC income taxes.
+
 ### Open Datasets
 
 - [BLS National Occupational Employment Statistics](https://www.bls.gov/oes/) — Salary data by occupation and state.
